@@ -206,6 +206,7 @@ xcopy /Y /I "$(SolutionDir)tools\win-mesa-gl\prebuilt\x64\*.dll" "$(OutDir)resou
     <ClCompile Include="src\backend_win\vm_gamepad.c" />
     <ClCompile Include="src\core\gamepad_protocol.c" />
     <ClCompile Include="src\backend_win\agent_overlay.c" />
+    <ClCompile Include="src\backend_win\file_explorer.c" />
     <ClCompile Include="src\backend_win\gpu_broker.c" />
     <ClCompile Include="src\app_win\webview2_bridge.c" />
     <ClCompile Include="src\app_win\headless.c" />
@@ -230,6 +231,7 @@ xcopy /Y /I "$(SolutionDir)tools\win-mesa-gl\prebuilt\x64\*.dll" "$(OutDir)resou
     <ClInclude Include="src\backend_win\vm_gamepad.h" />
     <ClInclude Include="src\core\gamepad_protocol.h" />
     <ClInclude Include="src\backend_win\agent_overlay.h" />
+    <ClInclude Include="src\backend_win\file_explorer.h" />
     <ClInclude Include="src\backend_win\dcomp_c.h" />
     <ClInclude Include="src\backend_win\gpu_broker.h" />
   </ItemGroup>
